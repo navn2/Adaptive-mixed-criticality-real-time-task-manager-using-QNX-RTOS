@@ -1,0 +1,16 @@
+# QNX Build Directory
+build/
+
+# Compiler generated files
+*.o
+*.d
+
+# Eclipse / Momentics IDE local settings
+.settings/
+
+# Temporary and local files
+*.tmp
+*.bak
+*~
+.DS_Store
+Thumbs.db
